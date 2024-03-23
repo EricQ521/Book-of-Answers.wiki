@@ -1,1 +1,1 @@
-Blog:www.eqshare521.wordpress.com
+Blog: www.eqshare521.wordpress.com
